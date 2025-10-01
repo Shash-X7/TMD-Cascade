@@ -1,0 +1,1 @@
+"""Temporal‑multi‑dimensional amplification package for the Numocore UPS."""

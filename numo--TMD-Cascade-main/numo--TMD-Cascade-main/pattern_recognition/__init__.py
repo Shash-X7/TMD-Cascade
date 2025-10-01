@@ -1,0 +1,1 @@
+"""Pattern recognition package for the Numocore UPS."""
